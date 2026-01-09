@@ -61,6 +61,10 @@ internal class WebConsoleNotifier(
         currentLogger.log("remove notification is not implemented")
     }
 
+    override fun setBadgeNumber(number: Int) {
+        //This function is iOS only
+    }
+
     private fun showNotification(title: String, body: String) {
         val options = NotificationOptions(body = body, icon = configuration.notificationIconPath)
         Notification(title, options)

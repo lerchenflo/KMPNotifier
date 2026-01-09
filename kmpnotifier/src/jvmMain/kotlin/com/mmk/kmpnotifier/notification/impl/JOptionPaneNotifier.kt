@@ -48,4 +48,8 @@ internal class JOptionPaneNotifier(private val configuration: NotificationPlatfo
     override fun removeAll() {
         currentLogger.log("No removeAll functionality")
     }
+
+    override fun setBadgeNumber(number: Int) {
+        //This function is iOS only
+    }
 }

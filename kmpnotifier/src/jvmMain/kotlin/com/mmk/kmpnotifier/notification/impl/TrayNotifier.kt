@@ -72,4 +72,8 @@ internal class TrayNotifier(private val configuration: NotificationPlatformConfi
         val systemTray = SystemTray.getSystemTray()
         systemTray.trayIcons.forEach { systemTray.remove(it) }
     }
+
+    override fun setBadgeNumber(number: Int) {
+        //This function is iOS only
+    }
 }
