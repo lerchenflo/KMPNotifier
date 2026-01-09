@@ -103,6 +103,10 @@ internal class AndroidNotifier(
         notificationManager.cancelAll()
     }
 
+    override fun setBadgeNumber(number: Int) {
+        //This function is iOS only
+    }
+
     private fun getPendingIntent(payloadData: Map<String, String>, id: Int): PendingIntent? {
         val intent = getLauncherActivityIntent()?.apply {
             putExtra(ACTION_NOTIFICATION_CLICK, ACTION_NOTIFICATION_CLICK)

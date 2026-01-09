@@ -54,4 +54,11 @@ public interface Notifier {
      * @see remove(id) for removing specific notification.
      */
     public fun removeAll()
+
+    /**
+     *  Set the badge number of notifications for iOS devices
+     *  @param number The number to set
+     */
+    public fun setBadgeNumber(number: Int)
+
 }
